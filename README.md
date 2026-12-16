@@ -19,8 +19,7 @@ bindIp / auth · keyfile &amp; x.509 cluster auth · TLS · server-side JS · en
 
 ---
 
-> ⚠️ **AUTHORISED SECURITY TESTING USE ONLY.** Audit only databases you own or are
-> explicitly permitted to assess.
+> ⚠️ **AUTHORISED USE ONLY** — Audit only databases you own or are explicitly permitted to assess. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -61,6 +60,12 @@ plus the hardened config to fix it — without connecting to the database.
 - **Hardened template** (`--template`), rule catalogue (`--list-rules` / `--explain`)
 - **Self-test** (`--demo`) with an insecure sample deployment
 - Interactive menu-driven TUI and a full non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
