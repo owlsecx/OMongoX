@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OMongoX
+GenericName=Offline MongoDB Config Auditor
+Comment=Offline MongoDB configuration auditor — bindIp/auth, keyfile/x.509 cluster auth, TLS, server-side JS, encryption at rest, auditing; CIS Benchmark / CWE / ATT&CK, A–F grade & SARIF
+Exec=x-terminal-emulator -e bash -c "OMongoX; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OScan;
+Keywords=OMongoX;owlsec;mongodb;mongod;database;cis;audit;tls;auth;
+StartupNotify=true

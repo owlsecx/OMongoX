@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# OMongoX runtime config / output (written under ~/OMongoX)
+/OMongoX/
+
+# compiled binary
+OMongoX
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
